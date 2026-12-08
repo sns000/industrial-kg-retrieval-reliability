@@ -1,0 +1,274 @@
+check,paper_value,recomputed,tolerance,ok,note
+E1 runs,500,500.0,0.0006,True,
+E3 runs,60,60.0,0.0006,True,
+E5 runs,100,100.0,0.0006,True,
+E7 test runs,100,100.0,0.0006,True,
+E7 calibration samples,100,100.0,0.0006,True,
+E8 frozen test runs,100,100.0,0.0006,True,
+E8 CAR-v2 test runs,100,100.0,0.0006,True,
+Total test runs in abstract,960,960.0,0.0006,True,
+E1: 200 questions per run and system,200,200.0,0.0,True,
+E1: max questions per run and system,200,200.0,0.0,True,
+E3: 200 questions per run and system,200,200.0,0.0,True,
+E3: max questions per run and system,200,200.0,0.0,True,
+E5: 200 questions per run and system,200,200.0,0.0,True,
+E5: max questions per run and system,200,200.0,0.0,True,
+Seeds in E1,10,10.0,0.0,True,
+No overlap of dev and test seeds,0,0.0,0.0,True,
+CAR-v2 typo seeds are fresh (not used by frozen E8),0,0.0,0.0,True,
+Clean Hybrid-R Plant A,1.0,1.0,0.0006,True,
+Clean best similarity Plant A,0.5405,0.5405,0.0006,True,
+Clean Hybrid-R Plant B,0.996,0.996,0.0006,True,
+Clean best similarity Plant B,0.538,0.538,0.0006,True,
+Best similarity system on clean input,"Dense+BM25 (A), CharTF (B)","Dense+BM25 (A), CharTF (B)",0.0,True,
+"Clean multi-hop complete, BM25",0.0,0.0,0.0,True,
+"Clean multi-hop complete, TF-IDF",0.0,0.0,0.0,True,
+"Clean multi-hop complete, CharTF",0.0,0.0,0.0,True,
+"Clean multi-hop complete, Dense",0.0,0.0,0.0,True,
+"Clean multi-hop complete, Dense+BM25",0.0,0.0,0.0,True,
+Dense entity (clean),0.929,0.929,0.0006,True,
+Dense direct (clean),0.259,0.259,0.0006,True,
+"Gap at clean, Plant A",0.46,0.4595,0.005,True,
+"Gap at 60% staleness, Plant A",0.171,0.171,0.0006,True,
+"Gap at clean, Plant B",0.46,0.458,0.005,True,
+"Gap at 60% staleness, Plant B",0.162,0.162,0.0006,True,
+"Paraphrase crossover, Plant A",0.99,0.98523,0.005,True,
+"Paraphrase crossover, Plant B",1.0,0.99893,0.005,True,
+"Tag-noise crossover, Plant B",0.89,0.89153,0.005,True,
+No tag-noise crossover in Plant A,none,,0.0,True,
+No staleness crossover in either plant,none,"[None, None]",0.0,True,
+E2 runs predicted,560,560.0,0.0,True,
+E2 MAE (independent Eq. 1-4),0.015162,0.01516,0.0006,True,
+E2 R2,0.983675,0.98367,0.002,True,
+E2 max error,0.0889,0.08887,0.0006,True,
+E2 bias,0.009741,0.00974,0.0006,True,
+E2 95% interval low (new bootstrap seed),0.013808,0.01382,0.0006,True,
+E2 95% interval high,0.016465,0.01653,0.0006,True,
+E2 single-seed MAE min,0.011821,0.01182,0.0006,True,
+E2 single-seed MAE max,0.017742,0.01774,0.0006,True,
+E2 MAE single-dial runs,0.014021,0.01402,0.0006,True,
+E2 MAE multi-dial runs,0.024667,0.02467,0.0006,True,
+E2 points file: largest difference from independent prediction,0.0,0.0,1e-09,True,
+"E3 best fixed mean, Plant A",0.598333,0.59833,0.0006,True,
+"E3 best fixed wrong asset, Plant A",0.106,0.106,0.0006,True,
+"E3 best fixed mean, Plant B",0.611167,0.61117,0.0006,True,
+"E3 best fixed wrong asset, Plant B",0.153333,0.15333,0.0006,True,
+E3 CAR complete (all runs),1.0,1.0,0.0,True,
+E3 CAR wrong asset (all runs),0.0,0.0,0.0,True,
+E3 largest McNemar p,3.1e-05,3e-05,1e-06,True,
+E3 best fixed count Hybrid-R,41,41.0,0.0,True,
+E3 best fixed count BM25-T,18,18.0,0.0,True,
+E3 best fixed count CharTF,1,1.0,0.0,True,
+E3 configurations where a dense system was best,0,0.0,0.0,True,
+Table IV BM25 Plant A,0.375,0.375,0.0006,True,
+Table IV BM25 Plant B,0.330833,0.33083,0.0006,True,
+Table IV BM25 wrong asset,0.393333,0.39333,0.0006,True,
+Table IV BM25 lookups,0.0,0.0,0.0006,True,
+Table IV TF-IDF Plant A,0.373667,0.37367,0.0006,True,
+Table IV TF-IDF Plant B,0.334333,0.33433,0.0006,True,
+Table IV TF-IDF wrong asset,0.369333,0.36933,0.0006,True,
+Table IV TF-IDF lookups,0.0,0.0,0.0006,True,
+Table IV CharTF Plant A,0.3975,0.3975,0.0006,True,
+Table IV CharTF Plant B,0.3785,0.3785,0.0006,True,
+Table IV CharTF wrong asset,0.310583,0.31058,0.0006,True,
+Table IV CharTF lookups,0.0,0.0,0.0006,True,
+Table IV Dense Plant A,0.316167,0.31617,0.0006,True,
+Table IV Dense Plant B,0.2515,0.2515,0.0006,True,
+Table IV Dense wrong asset,0.526917,0.52692,0.0006,True,
+Table IV Dense lookups,0.0,0.0,0.0006,True,
+Table IV Dense+BM25 Plant A,0.419,0.419,0.0006,True,
+Table IV Dense+BM25 Plant B,0.326667,0.32667,0.0006,True,
+Table IV Dense+BM25 wrong asset,0.32625,0.32625,0.0006,True,
+Table IV Dense+BM25 lookups,0.0,0.0,0.0006,True,
+Table IV BM25-T Plant A,0.525167,0.52517,0.0006,True,
+Table IV BM25-T Plant B,0.507833,0.50783,0.0006,True,
+Table IV BM25-T wrong asset,0.106417,0.10642,0.0006,True,
+Table IV BM25-T lookups,0.0,0.0,0.0006,True,
+Table IV TF-IDF+EF Plant A,0.383667,0.38367,0.0006,True,
+Table IV TF-IDF+EF Plant B,0.347333,0.34733,0.0006,True,
+Table IV TF-IDF+EF wrong asset,0.316,0.316,0.0006,True,
+Table IV TF-IDF+EF lookups,0.0,0.0,0.0006,True,
+Table IV Hybrid-R Plant A,0.572667,0.57267,0.0006,True,
+Table IV Hybrid-R Plant B,0.61,0.61,0.0006,True,
+Table IV Hybrid-R wrong asset,0.175917,0.17592,0.0006,True,
+Table IV Hybrid-R lookups,0.0,0.0,0.0006,True,
+Table IV CAR Plant A,1.0,1.0,0.0006,True,
+Table IV CAR Plant B,1.0,1.0,0.0006,True,
+Table IV CAR wrong asset,0.0,0.0,0.0006,True,
+Table IV CAR lookups,0.117083,0.11708,0.0006,True,
+Table IV CAR-noFuzzy Plant A,0.738167,0.73817,0.0006,True,
+Table IV CAR-noFuzzy Plant B,0.686167,0.68617,0.0006,True,
+Table IV CAR-noFuzzy wrong asset,0.0,0.0,0.0006,True,
+Table IV CAR-noFuzzy lookups,0.070667,0.07067,0.0006,True,
+Table IV CAR-noLearned Plant A,0.7955,0.7955,0.0006,True,
+Table IV CAR-noLearned Plant B,0.846,0.846,0.0006,True,
+Table IV CAR-noLearned wrong asset,0.0,0.0,0.0006,True,
+Table IV CAR-noLearned lookups,0.0575,0.0575,0.0006,True,
+Table IV CAR-noAbstain Plant A,0.815333,0.81533,0.0006,True,
+Table IV CAR-noAbstain Plant B,0.763667,0.76367,0.0006,True,
+Table IV CAR-noAbstain wrong asset,0.2105,0.2105,0.0006,True,
+Table IV CAR-noAbstain lookups,0.124667,0.12467,0.0006,True,
+Table IV CAR-noRepair Plant A,0.9175,0.9175,0.0006,True,
+Table IV CAR-noRepair Plant B,0.9,0.9,0.0006,True,
+Table IV CAR-noRepair wrong asset,0.0,0.0,0.0006,True,
+Table IV CAR-noRepair lookups,0.0,0.0,0.0006,True,
+E5 CAR complete at OCR 0.5,0.52,0.52025,0.005,True,
+E5 Hybrid-R complete at OCR 0.5,0.67,0.671,0.005,True,
+E5 CAR complete at OCR 1,0.03,0.02825,0.005,True,
+E5 Hybrid-R complete at OCR 1,0.32,0.324,0.005,True,
+E5 Dense+BM25 complete at OCR 1,0.36,0.3645,0.005,True,
+E5 BM25 wrong_asset at OCR 1,0.65,0.649,0.005,True,
+E5 Dense+BM25 wrong_asset at OCR 1,0.52,0.5235,0.005,True,
+E5 Hybrid-R wrong_asset at OCR 1,0.59,0.58925,0.005,True,
+"E5 CAR wrong asset, max over OCR rates",0.0,0.0,0.0,True,
+E8 CAR complete at typo 1.0,0.07,0.06825,0.005,True,
+E8 CAR wrong_asset at typo 1.0,0.085,0.085,0.005,True,
+E8 BM25 wrong_asset at typo 1.0,0.57,0.569,0.005,True,
+E8 Dense+BM25 wrong_asset at typo 1.0,0.42,0.42175,0.005,True,
+E8 Hybrid-R wrong_asset at typo 1.0,0.49,0.48925,0.005,True,
+E8 CAR-v2 complete at typo 1.0,0.27,0.267,0.005,True,
+E8 CAR-v2 wrong asset at typo 1.0,0.12,0.11625,0.005,True,
+CAR-v2 unchanged on designed dials (complete),1.0,1.0,0.0,True,
+CAR-v2 unchanged on designed dials (wrong asset),0.0,0.0,0.0,True,
+CAR-v2 identical to CAR on OCR questions (differing answers),0,0.0,0.0,True,
+"ocr|CAR resolver r, Plant A",0.0,0.0,0.0006,True,
+"ocr|CAR uncalibrated MAE, Plant A",0.4883,0.4883,0.0006,True,
+"ocr|CAR calibrated median MAE n=50, Plant A (new draws)",0.024931,0.0253,0.004,True,Monte Carlo: tolerance 0.004
+"ocr|CAR resolver r, Plant B",0.004618,0.00462,0.0006,True,
+"ocr|CAR uncalibrated MAE, Plant B",0.4815,0.4815,0.0006,True,
+"ocr|CAR calibrated median MAE n=50, Plant B (new draws)",0.017392,0.01763,0.004,True,Monte Carlo: tolerance 0.004
+"typo|CAR-v2 resolver r, Plant A",0.134121,0.13412,0.0006,True,
+"typo|CAR-v2 uncalibrated MAE, Plant A",0.424,0.424,0.0006,True,
+"typo|CAR-v2 calibrated median MAE n=50, Plant A (new draws)",0.024497,0.0244,0.004,True,Monte Carlo: tolerance 0.004
+"typo|CAR-v2 resolver r, Plant B",0.398874,0.39887,0.0006,True,
+"typo|CAR-v2 uncalibrated MAE, Plant B",0.2998,0.2998,0.0006,True,
+"typo|CAR-v2 calibrated median MAE n=50, Plant B (new draws)",0.0312,0.0312,0.004,True,Monte Carlo: tolerance 0.004
+"typo|CAR resolver r, Plant A",0.091373,0.09137,0.0006,True,
+"typo|CAR uncalibrated MAE, Plant A",0.4491,0.4491,0.0006,True,
+"typo|CAR calibrated median MAE n=50, Plant A (new draws)",0.024483,0.02495,0.004,True,Monte Carlo: tolerance 0.004
+"typo|CAR resolver r, Plant B",0.0,0.0,0.0006,True,
+"typo|CAR uncalibrated MAE, Plant B",0.4902,0.4902,0.0006,True,
+"typo|CAR calibrated median MAE n=50, Plant B (new draws)",0.0168,0.0168,0.004,True,Monte Carlo: tolerance 0.004
+"ocr|Hybrid-R resolver r, Plant A",0.0,0.0,0.0006,True,
+"ocr|Hybrid-R uncalibrated MAE, Plant A",0.1307,0.1307,0.0006,True,
+"ocr|Hybrid-R calibrated median MAE n=50, Plant A (new draws)",0.028473,0.02856,0.004,True,Monte Carlo: tolerance 0.004
+"ocr|Hybrid-R resolver r, Plant B",0.034377,0.03438,0.0006,True,
+"ocr|Hybrid-R uncalibrated MAE, Plant B",0.055586,0.05559,0.0006,True,
+"ocr|Hybrid-R calibrated median MAE n=50, Plant B (new draws)",0.027148,0.02662,0.004,True,Monte Carlo: tolerance 0.004
+"typo|Hybrid-R resolver r, Plant A",0.0,0.0,0.0006,True,
+"typo|Hybrid-R uncalibrated MAE, Plant A",0.143491,0.14349,0.0006,True,
+"typo|Hybrid-R calibrated median MAE n=50, Plant A (new draws)",0.026407,0.02666,0.004,True,Monte Carlo: tolerance 0.004
+"typo|Hybrid-R resolver r, Plant B",0.09026,0.09026,0.0006,True,
+"typo|Hybrid-R uncalibrated MAE, Plant B",0.076323,0.07632,0.0006,True,
+"typo|Hybrid-R calibrated median MAE n=50, Plant B (new draws)",0.028028,0.02565,0.004,True,Monte Carlo: tolerance 0.004
+CAR-v2 Plant B resolver unresolved share,0.452,0.45212,0.0006,True,
+E7 MAE at coupling 0.0,0.020447,0.02045,0.0006,True,
+E7 bias at coupling 0.0,0.012179,0.01218,0.0006,True,
+E7 50-question flag rate at coupling 0.0,0.0,0.0,0.001,True,
+E7 MAE at coupling 0.25,0.024349,0.02435,0.0006,True,
+E7 bias at coupling 0.25,0.014387,0.01439,0.0006,True,
+E7 50-question flag rate at coupling 0.25,0.0,0.0,0.001,True,
+E7 MAE at coupling 0.5,0.039015,0.03902,0.0006,True,
+E7 bias at coupling 0.5,0.035227,0.03523,0.0006,True,
+E7 50-question flag rate at coupling 0.5,0.2,0.2,0.001,True,
+E7 MAE at coupling 0.75,0.063863,0.06386,0.0006,True,
+E7 bias at coupling 0.75,0.063863,0.06386,0.0006,True,
+E7 50-question flag rate at coupling 0.75,0.15,0.15,0.001,True,
+E7 MAE at coupling 1.0,0.100894,0.10089,0.0006,True,
+E7 bias at coupling 1.0,0.100688,0.10069,0.0006,True,
+E7 50-question flag rate at coupling 1.0,0.45,0.45,0.001,True,
+E7 max error at coupling 1,0.1639,0.1639,0.0006,True,
+E7 paraphrased given noisy tag (g=1),0.73494,0.73494,0.005,True,
+E7 paraphrased given clean tag (g=1),0.12,0.11612,0.005,True,
+E7 rho=0 parameters within stated ranges,1,1.0,0.0,True,
+Cutoff 80 wrong asset (dev),0.048843,0.04884,0.0006,True,
+Cutoff 85 wrong asset (dev),0.02662,0.02662,0.0006,True,
+Cutoff 90 wrong asset (dev),0.0,0.0,0.0006,True,
+Cutoff 95 wrong asset (dev),0.0,0.0,0.0006,True,
+Cutoff 100 wrong asset (dev),0.0,0.0,0.0006,True,
+Cutoff experiment used dev seeds only,1,1.0,0.0,True,
+"Ratio, one dropped char, 6-char key",1,1.0,0.0,True,
+"Ratio, one dropped char, 5-char key (rejected)",0,0.0,0.0,True,
+"Ratio, one substituted char, 10-char key",1,1.0,0.0,True,
+"Ratio, one substituted char, 9-char key (rejected)",0,0.0,0.0,True,
+Rerun e1:nu plant B seed 3007,0,0,0.0,True,2600 stored question-system pairs compared (systems present in both)
+Rerun e3:12 plant A seed 4012,0,0,0.0,True,2600 stored question-system pairs compared (systems present in both)
+Rerun e5:ocr plant A seed 3004,0,0,0.0,True,2600 stored question-system pairs compared (systems present in both)
+Rerun e7:1 plant B seed 6003,0,0,0.0,True,800 stored question-system pairs compared (systems present in both)
+Rerun e8:typo plant B seed 3009,0,0,0.0,True,800 stored question-system pairs compared (systems present in both)
+Rerun e8v2:typo plant A seed 8005,0,0,0.0,True,400 stored question-system pairs compared (systems present in both)
+Rerun e9:real plant B seed 9004,0,0,0.0,True,800 stored question-system pairs compared (systems present in both)
+Rerun v3:ocr plant A seed 9203,0,0,0.0,True,400 stored question-system pairs compared (systems present in both)
+"Learned intent on paraphrased relationship questions, Plant A",0.83,0.83215,0.005,True,extra
+"Learned intent on paraphrased relationship questions, Plant B",0.84,0.83582,0.005,True,extra
+Learned intent on paraphrased multi-hop questions,1.0,1.0,0.0,True,extra
+Rule intent (Hybrid-R) on paraphrased questions,0.0,0.0,0.0,True,extra
+Plant A assets,40.0,40.0,0.0,True,extra
+Plant A corpus records,700.0,700.0,0.0,True,extra
+Plant B assets,80.0,80.0,0.0,True,extra
+Plant B corpus records,1400.0,1400.0,0.0,True,extra
+Tuned theta,0.9,0.9,0.0,True,extra
+Tuned BM25-T threshold,8.0,8.0,0.0,True,extra
+Code unchanged since freeze before E9: systems.py,1.0,1.0,0.0,True,round 2
+Code unchanged since freeze before E9: plantgen.py,1.0,1.0,0.0,True,round 2
+Code unchanged since freeze before E9: realnoise/variants.json,1.0,1.0,0.0,True,round 2
+E9 test runs,100.0,100.0,0.0,True,round 2
+E9 seeds are fresh,0.0,0.0,0.0,True,round 2
+E9 CAR complete at rate 1,0.93425,0.93425,0.0006,True,round 2
+E9 CAR wrong_asset at rate 1,0.0,0.0,0.0006,True,round 2
+E9 CAR-v3 complete at rate 1,0.89725,0.89725,0.0006,True,round 2
+E9 Hybrid-R complete at rate 1,0.82825,0.82825,0.0006,True,round 2
+E9 Hybrid-R wrong_asset at rate 1,0.08475,0.08475,0.0006,True,round 2
+E9 BM25 complete at rate 1,0.3995,0.3995,0.0006,True,round 2
+E9 CharTF complete at rate 1,0.57625,0.57625,0.0006,True,round 2
+E9 Dense+BM25 wrong_asset at rate 1,0.28125,0.28125,0.0006,True,round 2
+"E9 CAR wrong asset, max over rates",0.0,0.0,0.0,True,round 2
+E9 CAR losses are multi-hop (share of failures),1.0,1.0,0.0,True,round 2
+MaintNorm training texts,9600.0,9600.0,0.0,True,round 2
+Corpus upper-case share,0.31,0.306458,0.005,True,round 2
+Corpus lower-case share,0.2,0.2,0.005,True,round 2
+Corpus variant temperature -> temp is the most frequent,1.0,1.0,0.0,True,round 2
+Corpus variant bearing -> brg is the most frequent,1.0,1.0,0.0,True,round 2
+Corpus variant and -> & is the most frequent,1.0,1.0,0.0,True,round 2
+E10 CAR-v3 complete at OCR 1.0,0.89175,0.89175,0.0006,True,round 2
+E10 CAR complete at OCR 1.0,0.03,0.03,0.0006,True,round 2
+E10 CAR-v3 wrong asset over OCR rates (max),0.0,0.0,0.0,True,round 2
+E10 CAR-v3 designed dials complete,1.0,1.0,0.0,True,round 2
+E10 CAR-v3 designed dials wrong,0.0,0.0,0.0,True,round 2
+"E10 seeds fresh (OCR, typo)",0.0,0.0,0.0,True,round 2
+E11 BM25 coverage (E3),1.0,1.0,0.0006,True,round 2
+E11 BM25 selective accuracy (E3),0.44701287734853284,0.447013,0.0006,True,round 2
+E11 BM25 selective wrong (E3),0.23158116951657168,0.231581,0.0006,True,round 2
+E11 BM25 correct abstention (E3),0.0,0.0,0.0006,True,round 2
+E11 Dense+BM25 coverage (E3),1.0,1.0,0.0006,True,round 2
+E11 Dense+BM25 selective accuracy (E3),0.4722398142284146,0.47224,0.0006,True,round 2
+E11 Dense+BM25 selective wrong (E3),0.14661177960734642,0.146612,0.0006,True,round 2
+E11 Dense+BM25 correct abstention (E3),0.0,0.0,0.0006,True,round 2
+E11 BM25-T coverage (E3),0.7207093096896771,0.720709,0.0006,True,round 2
+E11 BM25-T selective accuracy (E3),0.5893380199179847,0.589338,0.0006,True,round 2
+E11 BM25-T selective wrong (E3),0.13547158758055067,0.135472,0.0006,True,round 2
+E11 BM25-T correct abstention (E3),0.8606492478226445,0.860649,0.0006,True,round 2
+E11 Hybrid-R coverage (E3),0.9824783618323834,0.982478,0.0006,True,round 2
+E11 Hybrid-R selective accuracy (E3),0.5894929093253115,0.589493,0.0006,True,round 2
+E11 Hybrid-R selective wrong (E3),0.12827675118177911,0.128277,0.0006,True,round 2
+E11 Hybrid-R correct abstention (E3),0.6369754552652415,0.636975,0.0006,True,round 2
+E11 CAR coverage (E3),1.0,1.0,0.0006,True,round 2
+E11 CAR selective accuracy (E3),1.0,1.0,0.0006,True,round 2
+E11 CAR selective wrong (E3),0.0,0.0,0.0006,True,round 2
+E11 CAR correct abstention (E3),1.0,1.0,0.0006,True,round 2
+E11 CAR coverage at typo 1.0,0.15,0.15325,0.005,True,round 2
+E11 CAR selective wrong at typo 1.0,0.55,0.554649,0.006,True,round 2
+BM25-T risk at full coverage,0.23,0.231581,0.005,True,round 2
+BM25-T risk at half coverage (median threshold),0.1,0.104285,0.01,True,round 2
+CAR-v3 cutoff 70 coverage,0.96,0.963056,0.005,True,round 2
+CAR-v3 cutoff 70 risk,0.053,0.053072,0.0006,True,round 2
+CAR-v3 cutoff 90 coverage,0.88,0.876389,0.005,True,round 2
+CAR-v3 cutoff 90 risk,0.017,0.016799,0.0006,True,round 2
+CAR-v3 cutoff 100 coverage,0.83,0.833889,0.005,True,round 2
+CAR-v3 cutoff 100 risk,0.014,0.013658,0.0006,True,round 2
+"real|CAR all median MAE, Plant A (new draws)",0.010938461538461572,0.010938,0.003,True,round 2; Monte Carlo tolerance 0.003
+"real|CAR all median MAE, Plant B (new draws)",0.01213636363636366,0.012736,0.003,True,round 2; Monte Carlo tolerance 0.003
+"real|Hybrid-R all median MAE, Plant A (new draws)",0.016923125996810194,0.017299,0.003,True,round 2; Monte Carlo tolerance 0.003
+"real|Hybrid-R all median MAE, Plant B (new draws)",0.02498351722847424,0.026548,0.003,True,round 2; Monte Carlo tolerance 0.003
+"real|CAR resolver median MAE, Plant A (new draws)",0.029800000000000014,0.0298,0.003,True,round 2; Monte Carlo tolerance 0.003
+"real|CAR resolver median MAE, Plant B (new draws)",0.03330000000000002,0.0333,0.003,True,round 2; Monte Carlo tolerance 0.003
