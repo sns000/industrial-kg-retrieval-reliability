@@ -1,0 +1,89 @@
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage{mathptmx}
+\usepackage[T1]{fontenc}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds,calc}
+% Drawn at final print size: 177.8 mm (7.0 in) wide, all labels 8 pt Times.
+\hyphenpenalty=10000 \exhyphenpenalty=10000
+\begin{document}
+\begin{tikzpicture}[
+  font=\fontsize{8}{9}\selectfont,
+  box/.style={draw=black!70, rounded corners=1.2pt, align=center, text width=32mm,
+              minimum height=10.5mm, inner sep=1.6pt, fill=white},
+  src/.style={box, fill=black!6},
+  core/.style={box, fill=blue!6},
+  path/.style={box, fill=green!9},
+  stop/.style={box, fill=orange!14},
+  plan/.style={box, dashed},
+  arr/.style={-{Stealth[length=1.6mm]}, draw=black!75, semithick},
+  darr/.style={arr, dashed},
+  halo/.style={preaction={draw=white, line width=2.6pt, -}},
+  lane/.style={draw=black!30, rounded corners=2.5pt, inner sep=0pt},
+  head/.style={font=\fontsize{8}{9}\selectfont\bfseries, anchor=south, text depth=0.4ex, text height=1.7ex},
+  sub/.style={font=\fontsize{8}{9}\selectfont\itshape}
+]
+\def\cA{17.2mm}\def\cB{65.0mm}\def\cC{112.8mm}\def\cD{160.6mm}
+\def\rA{0mm}\def\rB{-14.5mm}\def\rC{-29mm}\def\rD{-43.5mm}\def\rE{-58mm}
+
+\node[src] (eam)  at (\cA,\rA) {Asset register (EAM)\\functional locations, roles};
+\node[src] (hist) at (\cA,\rB) {Process historian\\tags, time-stamped values};
+\node[src] (rel)  at (\cA,\rC) {Reliability repository\\failure events and modes};
+\node[src] (cmms) at (\cA,\rD) {Work orders (CMMS)\\corrective, preventive};
+\node[src] (edms) at (\cA,\rE) {Engineering documents\\datasheets, P\&IDs};
+
+\node[core] (idmap) at (\cB,\rB) {Identity map\\IDs, aliases, roles};
+\node[core] (onto)  at (\cB,\rC) {Ontology schema (OWL)\\classes, typed relations};
+\node[core] (graph) at (\cB,\rD) {Typed graph store\\edges, source IDs, event time};
+\node[core] (index) at (\cB,\rE) {Evidence index\\BM25, TF-IDF, vectors};
+
+\node[box, fill=black!3] (query) at (\cC,\rA) {Engineer question};
+\node[core]  (idres)  at (\cC,\rB) {Fuzzy identity resolution\\separators, aliases, role, unit};
+\node[core]  (router) at (\cC,\rC) {Confidence-aware router\\learned intent, resolution status};
+\node[path]  (typed)  at (\cC,\rD) {Typed-path retrieval\\bounded paths, source repair};
+\node[path]  (lex)    at (\cC,\rE) {Lexical retrieval\\fills slots within the asset};
+
+\node[stop]  (abst) at (\cD,\rA) {Abstain and ask\\ambiguous or unresolved tag};
+\node[plan]  (rev)  at (\cD,\rB) {Qualified reviewer\\work authorization, MOC};
+\node[plan]  (llm)  at (\cD,\rC) {Answer layer (LLM)\\cited facts, comparisons};
+\node[core]  (env)  at (\cD,\rD) {Evidence envelope\\evidence ID, source, asset, time};
+\node[plan]  (gov)  at (\cD,\rE) {Governance services\\access, audit, validity, SHACL};
+
+\begin{scope}[on background layer]
+  \foreach \c/\n in {\cA/LA,\cB/LB,\cC/LC,\cD/LD}
+    \node[lane, fit={(\c-17.1mm,7.4mm) (\c+17.1mm,-64.8mm)}] (\n) {};
+\end{scope}
+\node[head] at (LA.north) {Source systems};
+\node[head] at (LB.north) {Semantic layer};
+\node[head] at (LC.north) {Query-time retrieval};
+\node[head] at (LD.north) {Grounded answer};
+
+\coordinate (bus) at ($(eam.east)+(3.2mm,0)$);
+\foreach \s in {eam,hist,rel,cmms,edms} \draw[semithick, black!75] (\s.east) -- (\s.east -| bus);
+\draw[semithick, black!75] (bus) -- (bus |- edms.east);
+\draw[arr] (bus |- idmap.west) -- (idmap.west);
+\draw[arr] (bus |- graph.west) -- (graph.west);
+\draw[arr] (bus |- index.west) -- (index.west);
+\draw[arr] (onto) -- (graph);
+
+\draw[arr] (query) -- (idres);
+\draw[arr] (idmap) -- (idres);
+\draw[arr] (idres) -- (router);
+\draw[arr] (router) -- (typed);
+\draw[arr] ([yshift=-2mm]router.west) -- ++(-3.4mm,0) |- ([yshift=2mm]lex.west);
+\draw[arr, halo] (graph.east) -- (typed.west);
+\draw[arr] ([yshift=-2mm]index.east) -- ([yshift=-2mm]lex.west);
+\draw[arr] (router.east) -- ++(3.6mm,0) |- (abst.west);
+
+\draw[arr] (typed.east) -- (env.west);
+\draw[arr] (lex.east) -- ++(3.6mm,0) |- ([yshift=-2.2mm]env.west);
+\draw[darr] (env) -- (llm);
+\draw[darr] (llm) -- (rev);
+\draw[darr] (abst) -- (rev);
+\draw[darr] (gov) -- (env);
+
+\node[anchor=north west, align=left] at ($(LA.south west)+(0,-1.6mm)$)
+  {\tikz[baseline=-0.6ex]{\draw[black!70, rounded corners=1pt] (0,-1mm) rectangle (3.6mm,1.2mm);}\ implemented and evaluated in this study\quad
+   \tikz[baseline=-0.6ex]{\draw[black!70, dashed, rounded corners=1pt] (0,-1mm) rectangle (3.6mm,1.2mm);}\ deployment component, not evaluated\quad
+   \tikz[baseline=-0.6ex]{\draw[black!70, rounded corners=1pt, fill=green!9] (0,-1mm) rectangle (3.6mm,1.2mm);}\ retrieval path\quad
+   \tikz[baseline=-0.6ex]{\draw[black!70, rounded corners=1pt, fill=orange!14] (0,-1mm) rectangle (3.6mm,1.2mm);}\ abstention};
+\end{tikzpicture}
+\end{document}

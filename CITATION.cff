@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or benchmark, please cite the paper and this software."
+title: "kg-retrieval-reliability: code and results for Predicting the Reliability of Knowledge-Graph Retrieval for Industrial Maintenance"
+type: software
+authors:
+  - family-names: "Sankesha Narayana"
+    given-names: "Shivaprasad"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-08"
+repository-code: "https://github.com/<your-username>/kg-retrieval-reliability"
+keywords:
+  - knowledge graphs
+  - retrieval-augmented generation
+  - reliability modeling
+  - entity resolution
+  - industrial maintenance
+preferred-citation:
+  type: conference-paper
+  title: "Predicting the Reliability of Knowledge-Graph Retrieval for Industrial Maintenance"
+  authors:
+    - family-names: "Sankesha Narayana"
+      given-names: "Shivaprasad"
+  year: 2026

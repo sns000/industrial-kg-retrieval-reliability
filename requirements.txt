@@ -1,0 +1,10 @@
+# Exact versions used for the paper. The trained intent classifier (code/out/intent.pkl) is a
+# scikit-learn pickle, so keep scikit-learn at this version to load it.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+rank-bm25==0.2.2
+rapidfuzz==3.14.7
+wordllama==0.4.0.post1
+matplotlib==3.11.2
